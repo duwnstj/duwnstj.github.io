@@ -96,3 +96,18 @@ AI 튜터는 어떤 정보가 부족하고, 그 정보가 결론에 어떤 영�
 IAM을 공부하면서 처음에는 여러 정책이 어떻게 합쳐져 하나의 결과를 만드는지 살펴봤다. Cloud X-Ray의 관점에서 생각해 보니 질문이 하나 더 생겼다. **지금 확보한 근거로 어떤 결론까지 말할 수 있을까?** 권한 분석 결과에 판단 근거와 미확인 정보를 함께 보여주는 방식을 고민하게 된 이유다.
 
 이 고민은 정책을 바꿨을 때의 권한도 미리 비교할 수 있을지에 대한 질문으로 이어졌다. 다음 글에서는 변경 전후에 어떤 권한이 달라지는지, 그 차이로 실제 서비스 영향을 어디까지 판단할 수 있는지 다루려 한다.
+
+<style>
+  article .content table th,
+  article .content table td {
+    white-space: normal;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+
+  article .content figure.highlight pre,
+  article .content figure.highlight code {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+</style>
