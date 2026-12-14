@@ -26,7 +26,8 @@ IAM 역할의 요청은 기본적으로 거부된다. AWS의 평가 규칙에 �
 | Resource-based Policy | S3 버킷 정책처럼 리소스에 붙어 특정 요청 주체의 접근을 허용하거나 거부한다. |
 | Permissions Boundary | 자격 증명 기반 정책이 사용자나 역할에 부여할 수 있는 권한의 상한을 정한다. |
 | Session Policy | 임시 자격 증명을 발급할 때 전달할 수 있으며, 해당 세션에서 자격 증명 기반 정책으로 얻는 권한을 제한한다. |
-| SCP(Service Control Policy) | AWS Organizations 멤버 계정의 사용자나 역할이 사용할 수 있는 권한의 상한을 정한다. |
+| SCP (Service Control Policy) | AWS Organizations 멤버 계정의 사용자나 역할이 사용할 수 있는 권한의 상한을 정한다. |
+{: .iam-policy-types }
 
 이 관계를 이해하려면 리소스 정책이 **누구에게** 권한을 주는지도 봐야 한다. 예를 들어 같은 계정의 버킷 정책이 역할 세션에 직접 권한을 주면, 권한 경계나 세션 정책에 해당 작업의 `Allow`가 없어도 그 권한이 적용될 수 있다. 이 경우에도 요청에 적용되는 명시적 `Deny`가 있으면 거부된다. [AWS IAM 정책 유형](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies.html) · [AWS IAM 정책 평가 로직](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic_policy-eval-denyallow.html)
 
@@ -103,6 +104,12 @@ IAM을 공부하면서 처음에는 여러 정책이 어떻게 합쳐져 하나�
     white-space: normal;
     word-break: keep-all;
     overflow-wrap: anywhere;
+  }
+
+  article .content .iam-policy-types :is(th, td):first-child {
+    min-width: 8.5rem;
+    word-break: normal;
+    overflow-wrap: normal;
   }
 
   article .content figure.highlight pre,
